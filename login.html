@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Login to Mian G & Sons: Access your exclusive account for premium shoes and bangles collections.">
+<title>Login | Mian G & Sons</title>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+body { 
+  font-family: 'Montserrat', sans-serif; 
+  margin:0; 
+  padding:0; 
+  background: linear-gradient(to bottom, #faf9f7, #f0e6d2); 
+  color: #333;
+}
+h1, h2, h3, h4, h5 { font-family: 'Playfair Display', serif; color: #1a1a2e; }
+
+.navbar { background-color: #000000; box-shadow: 0 4px 20px rgba(0,0,0,0.2); }
+.navbar-brand { color: #fff !important; font-weight: 700; font-size: 1.8rem; }
+.navbar-brand img { height: 45px; margin-right: 12px; }
+.nav-link { color: #fff !important; font-weight: 600; transition: all 0.3s; }
+.nav-link:hover, .nav-link.active { color: #d4af37 !important; font-weight: 700; }
+
+.section { padding: 100px 20px; min-height: 100vh; display: flex; align-items: center; }
+.form-container { 
+  background: #fff; 
+  padding: 50px; 
+  border-radius: 15px; 
+  box-shadow: 0 20px 50px rgba(0,0,0,0.1); 
+  max-width: 480px; 
+  margin: 0 auto; 
+  border: 1px solid #e6e0d2;
+}
+.form-container h2 { font-size: 2.5rem; color: #1a1a2e; }
+
+.form-control { 
+  border-radius: 10px; 
+  padding: 12px 15px; 
+  border: 1px solid #ccc; 
+  transition: all 0.3s;
+}
+.form-control:focus { 
+  border-color: #d4af37; 
+  box-shadow: 0 0 0 0.25rem rgba(212,175,55,0.2); 
+}
+
+.btn-luxury { 
+  background-color: #000000; 
+  color: #fff; 
+  border: 2px solid #d4af37; 
+  border-radius: 50px; 
+  padding: 14px 40px; 
+  font-weight: 600; 
+  transition: all 0.4s; 
+  width: 100%;
+}
+.btn-luxury:hover { 
+  background-color: #d4af37; 
+  color: #000; 
+  transform: translateY(-3px); 
+  box-shadow: 0 12px 30px rgba(212,175,55,0.3); 
+}
+
+footer { background-color: #000000; color: #e0e0e0; padding:80px 0 40px; }
+footer h5 { color: #d4af37; font-weight: 700; }
+footer a { color: #ccc; text-decoration: none; transition: 0.3s; }
+footer a:hover { color: #d4af37; }
+
+@media (max-width: 768px) {
+  .section { padding: 80px 20px; }
+  .form-container { padding: 30px; }
+}
+body { padding-top: 80px; }
+</style>
+</head>
+<body>
+
+<!-- Luxury Navbar -->
+<nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+  <div class="container">
+    <a class="navbar-brand" href="index.html">
+      <img src="https://static.vecteezy.com/system/resources/previews/048/035/152/non_2x/letter-g-with-negative-space-shoes-shape-and-crown-logo-design-template-simple-modern-king-sneaker-logo-concept-modern-shoes-logo-design-for-fashion-footwear-shop-retail-business-vector.jpg" alt="Mian G & Sons Logo">
+      Mian G & Sons
+    </a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navMenu">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+        <li class="nav-item"><a class="nav-link" href="products.html">Products</a></li>
+        <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+        <li class="nav-item"><a class="nav-link" href="cart.html">Cart (<span id="cart-count">0</span>)</a></li>
+        <li class="nav-item"><a class="nav-link active" href="login.html">Login</a></li>
+        <li class="nav-item"><a class="nav-link" href="product-detail.html">Product Detail</a></li>
+        <li class="nav-item"><a class="nav-link" href="checkout.html">Checkout</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- Luxury Login Section -->
+<section class="section">
+<div class="container">
+<h2 class="fw-bold mb-5 text-center">Exclusive Member Login</h2>
+<div class="form-container">
+<form id="login-form">
+<div class="mb-4">
+<label class="form-label">Email Address</label>
+<input type="email" class="form-control" placeholder="your@email.com" required>
+</div>
+<div class="mb-4">
+<label class="form-label">Password</label>
+<input type="password" class="form-control" placeholder="••••••••" required>
+</div>
+<button type="submit" class="btn btn-luxury">Access Account</button>
+</form>
+<p class="mt-4 text-center">New to Mian G & Sons? <a href="#" style="color: #d4af37; text-decoration: none; font-weight: 600;">Create an Account</a></p>
+</div>
+</div>
+</section>
+
+<!-- Luxury Footer -->
+<footer>
+<div class="container">
+<div class="row gy-5">
+<div class="col-md-4">
+<h5>About Mian G & Sons</h5>
+<p class="small">Since 2000, we have been crafting luxury footwear and exquisite jewelry with unmatched craftsmanship and attention to detail.</p>
+</div>
+<div class="col-md-4">
+<h5>Quick Links</h5>
+<ul class="list-unstyled small">
+<li><a href="index.html" class="d-block mb-2">Home</a></li>
+<li><a href="about.html" class="d-block mb-2">About</a></li>
+<li><a href="products.html" class="d-block mb-2">Products</a></li>
+<li><a href="contact.html" class="d-block mb-2">Contact</a></li>
+<li><a href="cart.html" class="d-block mb-2">Cart</a></li>
+<li><a href="login.html" class="d-block mb-2">Login</a></li>
+</ul>
+</div>
+<div class="col-md-4">
+<h5>Contact</h5>
+<p class="small mb-1"><i class="bi bi-telephone-fill"></i> +92-300-0000000</p>
+<p class="small mb-1"><i class="bi bi-geo-alt-fill"></i> Main Bazar, Lahore, Pakistan</p>
+<p class="small"><i class="bi bi-envelope-fill"></i> info@miangandsons.com</p>
+</div>
+</div>
+<div class="footer-bottom mt-5">
+<p>© 2025 Mian G & Sons — All Rights Reserved.</p>
+</div>
+</div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script>
+// Cart count update
+const cartKey = 'miang_cart';
+let cart = JSON.parse(localStorage.getItem(cartKey)) || [];
+const cartCountEl = document.getElementById('cart-count');
+if (cartCountEl) {
+  const totalItems = cart.reduce((sum, item) => sum + item.quantity, 0);
+  cartCountEl.textContent = totalItems;
+}
+
+// Login button -> Redirect to index.html (demo login)
+document.getElementById('login-form').addEventListener('submit', function (e) {
+  e.preventDefault();
+  alert('Login successful! Welcome back.');
+  window.location.href = 'index.html'; // Access Account button ab index.html par le jata hai
+});
+</script>
+</body>
+</html>
